@@ -19,7 +19,7 @@ A point drops back to 🌱 when the learner keeps getting it wrong.
 ## Chinese
 
 Roughly HSK 1, then HSK 2, then a few HSK 3 points the course already touches. Within each level, the most useful
-first. Statuses from the sessions of 2026-10-16 to 2026-10-27.
+first. Statuses from the sessions of 2026-10-16 to 2026-10-28.
 
 | | Point | Example | Sessions | Notes |
 |---|---|---|---|---|
@@ -27,7 +27,7 @@ first. Statuses from the sessions of 2026-10-16 to 2026-10-27.
 | 🌳 | 有 / 没有 | 我家有四个人。 | All | |
 | 🌳 | 吗 questions | 你喜欢咖啡吗? | All | |
 | 🌳 | 想 / 要 / 喜欢 + verb | 我想去中国。 | All | |
-| 🌿 | 很 + adjective | 中文很难。 | 2026-10-16 | Still drops 很 sometimes |
+| 🌿 | 很 + adjective | 中文很难。 | 2026-10-16, 2026-10-28 | Still drops 很 sometimes (多人 → 很多人) |
 | 🌿 | Question words 什么 / 谁 / 哪儿 / 几 / 多少 | 你叫什么名字? | 2026-10-16 | Uses 什么; the others not yet |
 | 🌿 | 的 for possession and before a noun | 很漂亮的城市 | All | Drops it before nouns, chains it (我的电话的) |
 | 🌿 | 不 vs 没 | 我不知道。我没坐过飞机。 | 2026-10-23, 2026-10-27 | |
@@ -62,7 +62,7 @@ first. Statuses from the sessions of 2026-10-16 to 2026-10-27.
 | 🌱 | 跟…一样 | 和学日语一样 | 2026-10-16 | |
 | 🌱 | Result complements (看见, 听懂, 看不见) | 我一般看不见他。 | 2026-10-23 | |
 | 🌱 | 不要 (don't) | 不要问两个。 | 2026-10-16 | |
-| | 吧 (suggestion, guess) | 我们去吧。 | | |
+| 🌿 | 吧 (suggestion, guess) | 我们去吧。 | 2026-10-28 | Wrote 我们换个话题吧 after my rows; 我名字觉得吧 had the wrong meaning; typed 把 once |
 | | 比 comparisons | 火车比飞机便宜。 | | |
 | | 怎么 / 怎么样 | 你怎么去公司?周末怎么样? | | |
 | | 为什么 | 你为什么学中文? | | Use rarely: reasons aren't always there |

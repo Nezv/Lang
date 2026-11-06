@@ -9,7 +9,12 @@ each session.
 ### Who they are
 
 - Brazilian, 25 (diary, 2026-08). Has always liked learning languages.
-- Wants a Chinese name (diary, 2026-08).
+- Wants a Chinese name (diary, 2026-08). On 2026-10-28 looked at several (鲍睿, 白诺, 鲁诺, 柏诺, 鲁文, 柏文…) and
+  picked none: doesn't want a name that sounds like Bruno, and wants to think of it themselves. Said to consider the
+  name closed.
+- Their name is Bruno. Says it is very hard for them to come to like things; likes slowly.
+- Calls themself a culture lover (2026-10-28). Mentioned Schopenhauer: people who do the same thing a lot start to
+  dislike it.
 - No Chinese person has heard their Chinese yet (diary, 2026-08).
 
 ### Daily life
@@ -20,6 +25,8 @@ each session.
 - Drinks two Monster Mango Loco a day, up to about 7 pm; sleeps fine.
 - Goes to bed at 10 pm on weekdays and at midnight on weekends.
 - Cooks when they get home, then chats with their girlfriend on the phone (diary, 2026-08).
+- Lately (2026-10-28) quite busy, working every day, and rarely thinks about their dreams for the future.
+- Usually spends Christmas alone, playing games.
 - Once called the police, for the first time ever, when a young man parked in front of the house and played loud
   music; it stopped after 20 minutes (diary, 2026-09-16).
 
@@ -103,14 +110,17 @@ each session.
 | 2026-10-23 | Chinese | The Minecraft mod and its 3D models, favourite dinosaur, Claude on the phone any time and from a distance, 之类的/等等/就像那样 (on request) |
 | 2026-10-27 | Chinese | When the internship ends, Nidec Aerospace and Nidec in Qingdao, travel from Qingdao, never flown, going to China with the girlfriend; asked what they do at home (already in this file: a mistake) |
 | 2026-10-27 | Chinese | Weather now in their city, coldest winter day, favourite temperature, never seen snow, Harbin's snow and ice festival, Shenzhen's and Beijing's weather and seasons (no longer wants Shenzhen), days until summer, Christmas in summer, a 10-colour pen and barcodes |
+| 2026-10-28 | Chinese | Christmas (alone, games), Golden Week and Chinese holidays (asked for by the learner), not disliking their own country, getting bored of repetition (Schopenhauer), busy lately and not thinking of dreams, Chinese names and what is popular (closed: the learner will think of it themselves) |
 | 2026-10-26 | Japanese | Favourite MLBB hero (Beatrix), why Japan (history, architecture, universities; not anime), Kyushu University, wanting to live in Japan then and Shenzhen now, graduating soon |
 
 ## Topic ideas (not covered yet)
 
 General topics, not follow-up questions from old sessions: each session opens fresh (see `Tutor.md`).
 
-Home town, what they study at university (graduating soon), favourite anime or series, cooking besides burgers, a
-Chinese name, festivals and holidays (Christmas is close), shopping, clothes, sport and health, friends from school,
-a normal weekend day hour by hour, the girlfriend's life and work, things on their desk or in their bag.
+Home town, what they study at university (graduating soon), favourite anime or series, cooking besides burgers, other
+Chinese festivals (Spring Festival, Mid-Autumn), shopping, clothes, sport and health, friends from school, a normal
+weekend day hour by hour, the girlfriend's life and work, things on their desk or in their bag, books and
+philosophy (they like Schopenhauer).
 
 Weather and seasons are covered: bring the words back with a quick quiz question, not a new weather conversation.
+The Chinese name is closed; don't bring it up. Christmas and Golden Week were covered on 2026-10-28.

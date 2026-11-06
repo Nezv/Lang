@@ -137,10 +137,10 @@ Typing slips come from the pinyin keyboard: same or similar pinyin (查/茶).
 
 1. Wrong character from the pinyin keyboard: 查/茶, 并/冰, 旺季/忘记, 白/百, 日月/日语, 香曲/想去(?), 快/钱,
    挺/听, 帮衬 and 比昂辰 for 编程, 原/远 (three times), 可谓/可以, 多/都(?), 主/住, 神怎/深圳, 做/坐, 群岛/青岛,
-   他/她, 痘院 and 多原 for 多远, 无毒 for 五度, 主/住 and 听/挺 again; in the diaries 相去/想去, 在/再. When a
+   他/她, 痘院 and 多原 for 多远, 无毒 for 五度, 主/住 and 听/挺 again; 吧/把 (2026-10-28); in the diaries 相去/想去, 在/再. When a
    sentence is unclear, try the pinyin first.
 2. Switches to English for unknown words (still, OK, restaurant, internship, mod, anytime, EU, summer, agree,
-   sounds): give the Chinese, no lesson. Words only my own specific question forced (dinosaurs, items) are not the
+   sounds, Golden Week, holiday, country, same, change, dreaming, culture): give the Chinese, no lesson. Words only my own specific question forced (dinosaurs, items) are not the
    learner's gaps.
 3. Word order of time, place and companion phrases: 在…的时候, 和…一起, 带…到, 上班的时候在公交车上学习; place
    after the verb without 在 (我想工作Nidec, 住群岛, 在主深圳 for 住在深圳); dates (开始了1月2026年 → 2026年1月开始);
@@ -149,11 +149,12 @@ Typing slips come from the pinyin keyboard: same or similar pinyin (查/茶).
 5. 二 vs 两; 一十三 for 十三; 和 between every list item (…模型和…模型和…, again on 2026-10-23); 还是 in statements
 6. Word choice: 好吃/好喝, 记得/觉得, 做 as a filler verb; 想了 for "wanted"; 玩 for 做 (a mod); 电话 for 手机;
    他 for an animal (它); 就像那样 for "and so on" (之类的, 等等); 都 for 也; 多什么 for 多少 and for 是什么意思
-   (twice on 2026-10-27)
-7. Missing 很 before adjectives; 的 after 自己; 的 chains (我的电话的用Claude); 不真的 for 不是真的; missing 是
+   (twice on 2026-10-27); 做工作 for 工作 and 去外部 for 出去 (2026-10-28); 梦想 (a noun) used as a verb for 做梦;
+   自己的 before a verb (自己的圣诞节 for 自己过圣诞节)
+7. Missing 很 before adjectives and before 多 (多人 for 很多人); 挺…了 for 挺…的; 的 after 自己; 的 chains (我的电话的用Claude); 不真的 for 不是真的; missing 是
    and 的 (都很漂亮城市)
 8. 的 after a bare time word (十一点的); 和 joining two clauses
-9. Word for word from English: 我一般他不看, 做东西不在, 买机子的家; a measure phrase without a verb (下班也九十分钟);
+9. Word for word from English: 开始会那东西不喜欢, 我喜欢的很慢, 我一般他不看, 做东西不在, 买机子的家; a measure phrase without a verb (下班也九十分钟);
    哥哥/弟弟
 
 ## Japanese

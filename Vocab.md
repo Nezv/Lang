@@ -61,7 +61,12 @@ A word drops back to 🌱 when the learner needs it given again.
 | 🌿 | 雪 | xuě | snow | 2026-10-27 | 我没见过雪, from the frame |
 | 🌿 | 见过 | jiànguo | have seen | 2026-10-27 | 我没见过雪, from the frame |
 | 🌿 | 左右 | zuǒyòu | about, roughly | 2026-10-27 | Given by me, then 六十天左右 |
-| 🌿 | 挺 | tǐng | quite, pretty | 2026-10-27 | Anki L57; typed 听很好 for 挺好 |
+| 🌿 | 挺 | tǐng | quite, pretty | 2026-10-27, 2026-10-28 | Anki L57; typed 听很好 for 挺好; wrote 挺忙了 (挺…的) |
+| 🌿 | 最近 | zuìjìn | lately | 2026-10-28 | Anki L65; brought in as an unseen word; wrote 最近挺忙 |
+| 🌿 | 忙 | máng | busy | 2026-10-28 | Anki L65; brought in as an unseen word; wrote 挺忙了 (挺忙的) |
+| 🌿 | 圣诞节 | Shèngdàn jié | Christmas | 2026-10-27, 2026-10-28 | Wrote it right in 自己过圣诞节 (wrote 自己的圣诞节) |
+| 🌿 | 话题 | huàtí | topic | 2026-10-28 | Wrote 换到话题; 换个话题 |
+| 🌿 | 梦想 | mèngxiǎng | dream, ambition (noun) | 2026-10-28 | The learner's own word; used as a verb (不太梦想); 做梦 is the verb |
 | 🌱 | 连词 | liáncí | conjunction | 2026-10-16 | Wrote "connective particles" |
 | 🌱 | 有点 | yǒudiǎn | a bit | 2026-10-16 | Anki L44; wrote 少贵 for 有点贵 |
 | 🌱 | 毫升 | háoshēng | millilitre | 2026-10-16 | Wrote "ml" |
@@ -120,7 +125,25 @@ A word drops back to 🌱 when the learner needs it given again.
 | 🌱 | 是什么意思 | shì shénme yìsi | what does it mean | 2026-10-27 | Anki L47 has 意思; wrote 有意思多什么 |
 | 🌱 | 上面 | shàngmiàn | on, on top | 2026-10-27 | Anki L76; wrote 书面 (这上面写的是什么?) |
 | 🌱 | 圆珠笔 | yuánzhūbǐ | ballpoint pen | 2026-10-27 | Asked about a photo of a pen; 笔 bǐ = pen |
-| 🌱 | 圣诞节 | Shèngdàn jié | Christmas | 2026-10-27 | Given in my rows |
+| 🌱 | 黄金周 | Huángjīnzhōu | Golden Week | 2026-10-28 | Wrote "Golden Week" |
+| 🌱 | 假期 | jiàqī | holiday | 2026-10-28 | Wrote "holiday" |
+| 🌱 | 放假 | fàngjià | to have time off | 2026-10-28 | Given in my rows |
+| 🌱 | 国庆节 | Guóqìng jié | National Day | 2026-10-28 | Given in my rows |
+| 🌱 | 过 (a holiday) | guò | to spend (a holiday) | 2026-10-28 | Wrote 我一般自己的圣诞节; 自己过圣诞节 |
+| 🌱 | 国家 | guójiā | country | 2026-10-28 | Anki L57; wrote "country" |
+| 🌱 | 一样 | yíyàng | same | 2026-10-28 | Anki L38; wrote "same"; 一样的事情 |
+| 🌱 | 事情 | shìqing | thing (non-physical) | 2026-10-28 | Anki L64; wrote 东西 for it |
+| 🌱 | 换 | huàn | to change | 2026-10-28 | Wrote "change" (换个话题) |
+| 🌱 | 文化 | wénhuà | culture | 2026-10-28 | Wrote "culture" |
+| 🌱 | 做梦 | zuòmèng | to dream (asleep) | 2026-10-28 | Wrote "dreaming" |
+| 🌱 | 很少 | hěn shǎo | rarely | 2026-10-28 | Anki L21 has 少; in a correction |
+| 🌱 | 喜欢上 | xǐhuan shang | to come to like | 2026-10-28 | Wrote 喜欢的很慢 (很难喜欢上) |
+| 🌱 | 累 | lèi | tired | 2026-10-28 | Anki L44; brought in as an unseen word, not written yet |
+| 🌱 | 想要 | xiǎngyào | to want (a thing) | 2026-10-28 | Anki L37; in a correction: 不想要最像…的名字 |
+| 🌱 | 正常 | zhèngcháng | normal | 2026-10-28 | Given in my rows |
+| 🌱 | 时间 | shíjiān | time | 2026-10-28 | Given in my rows |
+| 🌱 | 姓 | xìng | surname | 2026-10-28 | Given in my rows |
+| 🌱 | 叔本华 | Shūběnhuá | Schopenhauer | 2026-10-28 | Wrote "Schoppenhauer" |
 
 ## Japanese
 
